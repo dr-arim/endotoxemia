@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metabolic Endotoxemia Quiz | Gut Fixing Lab by Dr. Arim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="container">
+                <header class="brand-header">
+                    <div class="logo">
+                        <div class="logo-icon">🧬</div>
+                        <div class="brand-text">
+                            <h1 class="brand-name">Gut Fixing Lab</h1>
+                            <p class="brand-subtitle">by Dr. Arim</p>
+                        </div>
+                    </div>
+                    <p class="tagline">Evidence-Based Gut Health Solutions</p>
+                </header>
+
+                <div class="welcome-content">
+                    <div class="quiz-intro">
+                        <h2>📝 Metabolic Endotoxemia Self-Check Quiz</h2>
+                        <p class="intro-text">
+                            This comprehensive assessment evaluates your risk for metabolic endotoxemia - 
+                            a condition where bacterial toxins leak from your gut and trigger systemic inflammation.
+                        </p>
+                        <div class="quiz-stats">
+                            <div class="stat">
+                                <span class="stat-number">10</span>
+                                <span class="stat-label">Questions</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">2</span>
+                                <span class="stat-label">Minutes</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">4</span>
+                                <span class="stat-label">Categories</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="disclaimer-preview">
+                        <p><strong>Educational Tool Only:</strong> This quiz is for educational purposes and not a substitute for professional medical advice.</p>
+                    </div>
+
+                    <button class="btn btn--primary btn--lg start-quiz-btn" id="start-quiz-button">
+                        Start Assessment
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="container">
+                <div class="quiz-header">
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <span class="progress-text" id="progress-text">Question 1 of 10</span>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <div class="category-badge" id="category-badge">Gut Symptoms</div>
+                    <h3 class="question-text" id="question-text">Do you often feel bloated or gassy after meals?</h3>
+                    
+                    <div class="answer-buttons">
+                        <button class="answer-btn yes-btn" id="yes-button">
+                            <span class="btn-icon">✓</span>
+                            <span class="btn-text">YES</span>
+                        </button>
+                        <button class="answer-btn no-btn" id="no-button">
+                            <span class="btn-icon">✗</span>
+                            <span class="btn-text">NO</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="container">
+                <div class="results-content">
+                    <h2>Your Assessment Results</h2>
+                    
+                    <div class="score-display" id="score-display">
+                        <div class="score-circle">
+                            <span class="score-number" id="score-number">0</span>
+                            <span class="score-total">/10</span>
+                        </div>
+                        <div class="risk-level" id="risk-level">
+                            <h3 class="risk-title">Low Risk</h3>
+                            <p class="risk-description">Maintain gut health with lifestyle modifications</p>
+                        </div>
+                    </div>
+
+                    <div class="scientific-basis">
+                        <h4>📚 Scientific Basis</h4>
+                        <p>Higher blood LPS linked to fatty liver & insulin resistance (Cani et al., Diabetes 2007). Chronic low-grade endotoxemia drives skin inflammation & neurodegeneration (Hotamisligil, Nat Rev Immunol 2017). Dysbiosis symptoms overlap with Rome IV IBS + systemic inflammation markers (Bäckhed et al., Nat Rev Gastroenterol Hepatol 2017).</p>
+                    </div>
+
+                    <div class="disclaimer-full">
+                        <h4>⚠️ IMPORTANT DISCLAIMER</h4>
+                        <ul>
+                            <li><strong>This quiz is for educational purposes only</strong> and is not a substitute for professional medical advice, diagnosis, or treatment.</li>
+                            <li><strong>Dr. Arim and Gut Fixing Lab are not responsible</strong> for any decisions made based on this quiz.</li>
+                            <li><strong>Always consult with a qualified healthcare provider</strong> for medical concerns.</li>
+                            <li><strong>This tool is designed to raise awareness</strong> about gut health and should not be used for self-diagnosis.</li>
+                        </ul>
+                    </div>
+
+                    <div class="cta-section">
+                        <h4>What's Next?</h4>
+                        <div class="cta-buttons">
+                            <button class="btn btn--primary" id="share-button">
+                                📸 Share Results for Personalized Guidance
+                            </button>
+                            <button class="btn btn--secondary" id="instagram-button">
+                                📱 Follow @gutfixinglab on Instagram
+                            </button>
+                            <button class="btn btn--outline" id="consultation-button">
+                                🩺 Book Consultation with Dr. Arim
+                            </button>
+                        </div>
+                        <p class="cta-note">Share your screenshot with us for personalized guidance in chat, or book a consultation if you need comprehensive support!</p>
+                    </div>
+
+                    <button class="btn btn--outline retake-btn" id="retake-button">
+                        🔄 Retake Assessment
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="share-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>📸 Screenshot Shared!</h3>
+            <p>Take a screenshot of your results and share it with us on Instagram @gutfixinglab for personalized guidance!</p>
+            <div class="modal-actions">
+                <button class="btn btn--primary" id="close-modal-button">Got It!</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
